@@ -1,13 +1,11 @@
-### Workflow Page
-
-#### 1. User Request
+### 1. User Request
 
 The user initiates a conversation with the **SayNoMore** Telegram bot, providing their travel preferences and details.
 
 **Example:**
 **User:** “Planning a trip to Khabarovsk in three weeks.”
 
-#### 2. Request Processing
+### 2. Request Processing
 
 The system processes the user’s input to extract relevant information. Key details to gather include:
 - **Destination City**: Where the user plans to travel.
@@ -42,7 +40,7 @@ With this additional input, the extracted details now include:
 
 The data is re-validated to ensure all details are accurate and relevant.
 
-#### 3. Responding to the User
+### 3. Responding to the User
 
 The validated details are used to query the Aviasales API for:
 - **Flight Tickets**: Retrieve available flight options.
@@ -62,7 +60,3 @@ Potential challenges:
 Assuming successful data retrieval, the response is formatted for the user:
 - **Flight Options**: Apply filters such as the cheapest ticket. Use the user-provided budget if available to tailor suggestions.
 - **Attractions and Recommendations**: Offer to provide additional information about local attractions in a follow-up message.
-
----
-
-This updated Workflow page outlines how **SayNoMore** processes user requests, validates information, and provides tailored travel recommendations.
