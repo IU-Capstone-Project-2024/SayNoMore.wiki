@@ -1,9 +1,3 @@
-Here’s the updated Home Page for the **SayNoMore** project documentation in English:
-
----
-
-# SayNoMore Project Documentation
-
 ## Overview
 
 **SayNoMore** is a personal assistant designed to simplify travel planning. It integrates advanced AI capabilities with real-time data from multiple sources to provide users with tailored travel recommendations and options.
