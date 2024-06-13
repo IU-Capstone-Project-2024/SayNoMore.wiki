@@ -12,7 +12,7 @@ Here’s the updated Home Page for the **SayNoMore** project documentation in En
 
 Explore the details of our project through the following sections:
 
-- [Workflow](#workflow)
+- [Workflow](Workflow)
   - Learn how user requests are processed and handled.
   
 - [Architecture](#architecture)
