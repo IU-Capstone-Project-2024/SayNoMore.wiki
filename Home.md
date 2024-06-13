@@ -6,7 +6,7 @@
 
 Explore the details of our project through the following sections:
 
-- [Workflow](Workflow)
+- [Workflow](Home/Workflow)
   - Learn how user requests are processed and handled.
   
 - [Architecture](#architecture)
