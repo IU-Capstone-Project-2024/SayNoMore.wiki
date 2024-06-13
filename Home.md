@@ -9,10 +9,10 @@ Explore the details of our project through the following sections:
 - [Workflow](Workflow)
   - Learn how user requests are processed and handled.
   
-- [Architecture](#architecture)
+- [Architecture](Architecture)
   - Understand the technical structure and components of the system.
   
-- [Additional Notes](#additional-notes)
+- [Additional Notes](Additional-notes)
   - Discover potential challenges and solutions, and find examples of user interactions.
 
 ## End of Documentation
