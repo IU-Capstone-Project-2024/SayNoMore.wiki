@@ -1,16 +1,30 @@
-# Документация проекта SayNoMore
+Here’s the updated Home Page for the **SayNoMore** project documentation in English:
 
-## Общая идея
-Этот документ описывает общую идею проекта SayNoMore - персонального ассистента для планирования путешествий.
+---
 
-**Роман** погрузился в изучение API, исходя из чего сформировал широкий горизонт возможностей для SayNoMore. Требуется консультация с этим экспертом!
+# SayNoMore Project Documentation
 
-[Workflow](Workflow)
+## Overview
 
-[Архитектура](Архитектура)
+**SayNoMore** is a personal assistant designed to simplify travel planning. It integrates advanced AI capabilities with real-time data from multiple sources to provide users with tailored travel recommendations and options.
 
-[Дополнительно](Дополнительно)
+**Roman Makeev** has extensively researched various APIs, opening up a broad range of possibilities for **SayNoMore**. His expertise is crucial in shaping the functionality and scope of the project.
 
-## Конец документации
+Explore the details of our project through the following sections:
 
-Документация будет дополняться по мере развития проекта.
+- [Workflow](#workflow)
+  - Learn how user requests are processed and handled.
+  
+- [Architecture](#architecture)
+  - Understand the technical structure and components of the system.
+  
+- [Additional Notes](#additional-notes)
+  - Discover potential challenges and solutions, and find examples of user interactions.
+
+## End of Documentation
+
+The documentation will be updated continuously as the project progresses.
+
+---
+
+This streamlined Home Page provides a clear introduction and guides users to explore different aspects of the **SayNoMore** project.
