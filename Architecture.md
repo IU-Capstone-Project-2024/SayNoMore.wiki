@@ -1,6 +1,6 @@
 The architecture of **SayNoMore** is designed to efficiently handle user interactions, process requests, and provide real-time travel recommendations through the integration of various modules and external APIs. Below is a detailed breakdown of each module and its components.
 
-#### Module A: Request Analyzer
+### Module A: Request Analyzer
 
 **Purpose**: 
 - This module is responsible for interpreting user inputs, extracting essential travel details, and verifying the accuracy and relevance of the provided information.
@@ -51,7 +51,7 @@ The architecture of **SayNoMore** is designed to efficiently handle user interac
 
 ---
 
-#### Module B: API Collector
+### Module B: API Collector
 
 **Purpose**: 
 - This module fetches real-time travel data from external APIs, providing the latest information on flight and hotel availability, prices, and options.
@@ -92,7 +92,7 @@ The architecture of **SayNoMore** is designed to efficiently handle user interac
 
 ---
 
-#### Module C: Telegram Bot Interface
+### Module C: Telegram Bot Interface
 
 **Purpose**: 
 - This module serves as the user interface, enabling interactions between users and the **SayNoMore** system through the Telegram Bot API.
